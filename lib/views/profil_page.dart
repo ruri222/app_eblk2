@@ -103,7 +103,7 @@ class _ProfilPageState extends State<ProfilPage> {
                       colors: [
                         const Color(0xFF0B3C5D).withOpacity(1.0),
                         const Color(0xFF1F4E6D).withOpacity(0.8),
-                        Colors.black.withOpacity(0.3),
+                        Colors.transparent,
                       ],
                     ),
                   ),
@@ -159,19 +159,9 @@ class _ProfilPageState extends State<ProfilPage> {
 
                 const SizedBox(height: 10),
 
-                Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 6),
-                  decoration: BoxDecoration(
-                    color: Colors.blue[800],
-                    borderRadius: BorderRadius.circular(20),
-                  ),
-                  child: const Text(
-                    "Teknik Informatika",
-                    style: TextStyle(color: Colors.white),
-                  ),
-                ),
 
-                const SizedBox(height: 30),
+
+
 
                 Expanded(
                   child: Container(

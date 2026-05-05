@@ -10,9 +10,7 @@ class AppController {
   // ======================
   // ✅ HARUS SESUAI: /api/mobile (karena prefix di Laravel)
   // ✅ Ganti IP dengan ipconfig laptop Anda
-  static const String baseUrl = "http://172.16.110.88:8000/api/mobile";
-
-  // ======================
+  static const String baseUrl = "http://172.16.110.98:8000/api/mobile";  // ======================
   // 🎯 TEXT CONTROLLER
   // ======================
   final TextEditingController usernameController = TextEditingController();
@@ -240,6 +238,26 @@ class AppController {
 
     return jsonDecode(response.body);
   }
-
+//pssword
+  Future<Map<String, dynamic>> sendOtp(String email) async {
+    return _post('$baseUrl/send-otp', {
+      'email': email,
+    });
+  }
+  Future<Map<String, dynamic>> verifyOtp(String email, String otp) async {
+    return _post('$baseUrl/verify-otp', {
+      'email': email,
+      'otp': otp,
+    });
+  }
+  Future<Map<String, dynamic>> resetPasswordOtp({
+    required String email,
+    required String password,
+  }) async {
+    return _post('$baseUrl/reset-password-otp', {
+      'email': email,
+      'password': password,
+    });
+  }
 
 }

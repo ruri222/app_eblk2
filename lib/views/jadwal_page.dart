@@ -89,10 +89,7 @@ class _JadwalPageState extends State<JadwalPage> {
                   left: 16,
                   child: Row(
                     children: [
-                      GestureDetector(
-                        onTap: () => Navigator.pop(context),
-                        child: const Icon(Icons.arrow_back, color: Colors.white),
-                      ),
+
                       const SizedBox(width: 10),
                       const Text(
                         "Jadwal",
